@@ -1,0 +1,214 @@
+{
+  "chosen_model": "No change",
+  "data_n": 52,
+  "peak_quarter": "2018Q3",
+  "peak_rppi": 270.4,
+  "end_rppi": 191.8,
+  "end_earnings": 20000.0,
+  "end_relative_index": 81.31871345029239,
+  "decomposition": [
+    {
+      "start": "2013Q1",
+      "end": "2025Q4",
+      "price_pct": 12.163742690058488,
+      "earnings_pct": 37.93103448275863,
+      "pressure_pct": -18.68128654970761,
+      "price_log_contribution": 11.478960594667807,
+      "earnings_log_contribution": -32.158362412746236,
+      "total_log_change": -20.67940181807843,
+      "price_share_of_log_change": -0.5550915203278571
+    },
+    {
+      "start": "2018Q3",
+      "end": "2025Q4",
+      "price_pct": -29.06804733727809,
+      "earnings_pct": 0.0,
+      "pressure_pct": -29.06804733727809,
+      "price_log_contribution": -34.3449181719471,
+      "earnings_log_contribution": -0.0,
+      "total_log_change": -34.3449181719471,
+      "price_share_of_log_change": 1.0
+    },
+    {
+      "start": "2022Q1",
+      "end": "2025Q4",
+      "price_pct": -26.173979984603534,
+      "earnings_pct": 0.0,
+      "pressure_pct": -26.173979984603534,
+      "price_log_contribution": -30.345894178716122,
+      "earnings_log_contribution": -0.0,
+      "total_log_change": -30.345894178716122,
+      "price_share_of_log_change": 1.0
+    }
+  ],
+  "regions": [
+    {
+      "region": "rppi",
+      "peak_quarter": "2018Q3",
+      "peak_value": 270.4,
+      "end_value": 191.8,
+      "peak_to_end_pct": -29.06804733727809,
+      "2013q1_to_end_pct": 12.163742690058488
+    },
+    {
+      "region": "peninsula_rppi",
+      "peak_quarter": "2018Q3",
+      "peak_value": 272.9,
+      "end_value": 189.7,
+      "peak_to_end_pct": -30.487358006595823,
+      "2013q1_to_end_pct": 12.115839243498815
+    },
+    {
+      "region": "islands_rppi",
+      "peak_quarter": "2021Q4",
+      "peak_value": 269.4,
+      "end_value": 200.1,
+      "peak_to_end_pct": -25.72383073496659,
+      "2013q1_to_end_pct": 11.043285238623746
+    }
+  ],
+  "model_scores": [
+    {
+      "model": "No change",
+      "split": "validation",
+      "n": 20,
+      "mae": 1.556785448617748,
+      "rmse": 1.9805725985198384,
+      "parameters": 0
+    },
+    {
+      "model": "No change",
+      "split": "holdout",
+      "n": 8,
+      "mae": 2.506588812074395,
+      "rmse": 2.728132351316179,
+      "parameters": 0
+    },
+    {
+      "model": "Mean change",
+      "split": "validation",
+      "n": 20,
+      "mae": 2.0845183484892074,
+      "rmse": 2.565833234688407,
+      "parameters": 1
+    },
+    {
+      "model": "Mean change",
+      "split": "holdout",
+      "n": 8,
+      "mae": 2.77161762082067,
+      "rmse": 3.031693904121396,
+      "parameters": 1
+    },
+    {
+      "model": "AR(1)",
+      "split": "validation",
+      "n": 20,
+      "mae": 1.8733523746201755,
+      "rmse": 2.295305135818127,
+      "parameters": 2
+    },
+    {
+      "model": "AR(1)",
+      "split": "holdout",
+      "n": 8,
+      "mae": 1.8012687479404588,
+      "rmse": 1.9381835776540577,
+      "parameters": 2
+    },
+    {
+      "model": "AR(1) + earnings",
+      "split": "validation",
+      "n": 20,
+      "mae": 2.0435948753370186,
+      "rmse": 2.4102088861830095,
+      "parameters": 3
+    },
+    {
+      "model": "AR(1) + earnings",
+      "split": "holdout",
+      "n": 8,
+      "mae": 1.799599994533699,
+      "rmse": 1.9916930942846895,
+      "parameters": 3
+    },
+    {
+      "model": "AR(1) + earnings + seasons",
+      "split": "validation",
+      "n": 20,
+      "mae": 1.803921360574483,
+      "rmse": 2.051831040761786,
+      "parameters": 6
+    },
+    {
+      "model": "AR(1) + earnings + seasons",
+      "split": "holdout",
+      "n": 8,
+      "mae": 2.064025251559311,
+      "rmse": 2.7206471515473636,
+      "parameters": 6
+    }
+  ],
+  "diagnostics": [
+    {
+      "model": "Levels OLS (diagnostic only)",
+      "n": 52,
+      "durbin_watson": 0.1651197984935674,
+      "ljung_box_lag4_p": 2.9617625108529145e-17,
+      "breusch_pagan_p": 0.873188102625569,
+      "max_cooks_distance": 0.29265201966117077
+    },
+    {
+      "model": "Levels plus trend (diagnostic only)",
+      "n": 52,
+      "durbin_watson": 0.32217516228780163,
+      "ljung_box_lag4_p": 9.167152828318349e-14,
+      "breusch_pagan_p": 0.0006115869743817705,
+      "max_cooks_distance": 0.2673988216906695
+    },
+    {
+      "model": "Changes OLS",
+      "n": 50,
+      "durbin_watson": 1.1433538670695764,
+      "ljung_box_lag4_p": 0.01989440080323814,
+      "breusch_pagan_p": 0.6118528993019376,
+      "max_cooks_distance": 0.18371076828490232
+    },
+    {
+      "model": "AR(1)",
+      "n": 50,
+      "durbin_watson": 2.017457070680984,
+      "ljung_box_lag4_p": 0.775388852991048,
+      "breusch_pagan_p": 0.760155661650258,
+      "max_cooks_distance": 0.2132190448759233
+    },
+    {
+      "model": "AR(1) + earnings",
+      "n": 50,
+      "durbin_watson": 2.0088561311320112,
+      "ljung_box_lag4_p": 0.7548653179654012,
+      "breusch_pagan_p": 0.30548238402672107,
+      "max_cooks_distance": 0.38722717579559945
+    },
+    {
+      "model": "AR(1) + earnings from 2017",
+      "n": 36,
+      "durbin_watson": 2.1839185374463628,
+      "ljung_box_lag4_p": 0.01194676235489919,
+      "breusch_pagan_p": 0.4115891911624131,
+      "max_cooks_distance": 0.28890414525189084
+    }
+  ],
+  "earnings_loo_range": [
+    0.11334023108561038,
+    0.2826068904992636
+  ],
+  "external_2026": {
+    "n": 3,
+    "last_quarter": "2026Q3",
+    "rppi": 183.3,
+    "earnings_mop": 20500.0,
+    "price_vs_peak_pct": -32.211538461538446,
+    "earnings_vs_peak_pct": 2.499999999999991
+  }
+}

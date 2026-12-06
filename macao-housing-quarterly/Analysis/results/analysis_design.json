@@ -1,0 +1,33 @@
+{
+  "question": "Do past earnings changes improve one-quarter-ahead property-price forecasts?",
+  "data": "52 official non-overlapping calendar quarters, 2013Q1-2025Q4",
+  "target": "100 * difference(log(overall RPPI)); log percentage points",
+  "validation": "Expanding window, 2019Q1-2023Q4 (20 forecasts)",
+  "holdout": "2024Q1-2025Q4 (8 forecasts); never used for model selection",
+  "selection": "Lowest validation MAE; among models within 5 percent of lowest MAE, choose fewest estimated coefficients.",
+  "covariance": "Newey-West HAC, 4 lags, small-sample correction, t reference",
+  "scope": "Exploratory association and backtesting with the latest revised data, not causal or real-time forecasting.",
+  "candidates": {
+    "No change": [],
+    "Mean change": [
+      "const"
+    ],
+    "AR(1)": [
+      "const",
+      "price_lag"
+    ],
+    "AR(1) + earnings": [
+      "const",
+      "price_lag",
+      "earnings_lag"
+    ],
+    "AR(1) + earnings + seasons": [
+      "const",
+      "price_lag",
+      "earnings_lag",
+      "q2",
+      "q3",
+      "q4"
+    ]
+  }
+}

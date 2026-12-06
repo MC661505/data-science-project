@@ -1,0 +1,25 @@
+{
+  "url": "https://www.dsec.gov.mo/TimeSeriesApi/App/IndicatorValue/LatestSameEndPeriodv3",
+  "payload": {
+    "indicator_ids": [
+      65050,
+      65051,
+      65052,
+      55057
+    ],
+    "language": "en-US",
+    "types": [
+      "VAL",
+      "VAL",
+      "VAL",
+      "VAL"
+    ],
+    "dataPeriods": [
+      "QUARTERLY"
+    ],
+    "fromYear": 2026,
+    "toYear": 2026
+  },
+  "retrieved_utc": "2026-11-11T16:08:36.304436+00:00",
+  "sha256": "f3ceb1650a5704e220539e16ffc1c1000b73d8b71ba8888689499573ce213626"
+}

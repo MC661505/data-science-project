@@ -1,0 +1,58 @@
+[
+  {
+    "file": "IBMPlexSans-Regular.ttf",
+    "url": "https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-Regular.ttf",
+    "bytes": 200500,
+    "sha256": "975dcda37d80f038dcd143c22e33ca2d97a0cc5a929aace1c749153b0fe1afa5",
+    "retrieved": "2026-11-04"
+  },
+  {
+    "file": "IBMPlexSans-Medium.ttf",
+    "url": "https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-Medium.ttf",
+    "bytes": 202460,
+    "sha256": "331c8639d7598b2cde62a911a71db195e30cb655cd6bdf2e324a7e984955f907",
+    "retrieved": "2026-11-04"
+  },
+  {
+    "file": "IBMPlexSans-SemiBold.ttf",
+    "url": "https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-SemiBold.ttf",
+    "bytes": 202632,
+    "sha256": "a20caf8286023a6a7a85e40b1d2a4ae9fc3e3b1f9eda8f4c542dd4986af67bb1",
+    "retrieved": "2026-11-04"
+  },
+  {
+    "file": "IBMPlexSans-Italic.ttf",
+    "url": "https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans/fonts/complete/ttf/IBMPlexSans-Italic.ttf",
+    "bytes": 207920,
+    "sha256": "a9c6ef9942c49e49d11e11a6dacc0b3a087978757e9b22a06b8ac22a6400fb15",
+    "retrieved": "2026-11-04"
+  },
+  {
+    "file": "IBMPlexSansCondensed-Regular.ttf",
+    "url": "https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans-condensed/fonts/complete/ttf/IBMPlexSansCondensed-Regular.ttf",
+    "bytes": 200448,
+    "sha256": "87aaee6ba9d2f80b8a3c1f6669e8c3d478b28b482f1d804917b3894694ccc12b",
+    "retrieved": "2026-11-04"
+  },
+  {
+    "file": "IBMPlexSansCondensed-Medium.ttf",
+    "url": "https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans-condensed/fonts/complete/ttf/IBMPlexSansCondensed-Medium.ttf",
+    "bytes": 202500,
+    "sha256": "0c6b79ef4a7de76ffc6bf2091980e5f81a1a87ac3967566bc98aae0baa518f54",
+    "retrieved": "2026-11-04"
+  },
+  {
+    "file": "IBMPlexSansCondensed-SemiBold.ttf",
+    "url": "https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans-condensed/fonts/complete/ttf/IBMPlexSansCondensed-SemiBold.ttf",
+    "bytes": 202624,
+    "sha256": "acc2b1e3b9597ee13b08b767f845bd038fe120cbee806859af7c01b60fe6e9e6",
+    "retrieved": "2026-11-04"
+  },
+  {
+    "file": "OFL-IBM-Plex.txt",
+    "url": "https://raw.githubusercontent.com/IBM/plex/master/packages/plex-sans/fonts/complete/ttf/license.txt",
+    "bytes": 4360,
+    "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+    "retrieved": "2026-11-04"
+  }
+]

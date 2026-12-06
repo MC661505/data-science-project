@@ -1,3 +1,13 @@
+# Data science projects
+
+## CISC7204 Team 04 quarterly study
+
+[Macao housing prices and resident earnings](macao-housing-quarterly/README.md) is the final semester study. It includes the notebook, quarterly input data, reproducibility instructions and derived results.
+
+## Earlier work
+
+The original README is retained below as background. The final study uses the audited quarterly sample and its own results.
+
 # data-science-project
 # Macao Housing‑Affordability Analysis (2013‑2025)
 

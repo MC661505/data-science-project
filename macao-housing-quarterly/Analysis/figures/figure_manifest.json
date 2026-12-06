@@ -1,0 +1,58 @@
+[
+  {
+    "file": "01_quarterly_trends",
+    "description": "52 observed quarters; both series rebased to their own 2013Q1 value. Quarterly endpoints differ from annual averages.",
+    "source": "quarterly_inputs.csv; DSEC 65050/65051/65052/55057",
+    "transformation": "See figures.py and analyze.py",
+    "uncertainty": "None for observed official index values; HAC intervals for coefficients"
+  },
+  {
+    "file": "02_price_heatmap",
+    "description": "Each cell is an observed quarterly log change. 2013Q1 is missing because the study starts there; missing is not zero. A common symmetric colour scale is used.",
+    "source": "quarterly_inputs.csv; DSEC 65050/65051/65052/55057",
+    "transformation": "See figures.py and analyze.py",
+    "uncertainty": "None for observed official index values; HAC intervals for coefficients"
+  },
+  {
+    "file": "03_regions",
+    "description": "Two official regional series, each rebased separately. Regional index levels do not measure absolute price per square metre. No neighbourhood observations are invented.",
+    "source": "quarterly_inputs.csv; DSEC 65050/65051/65052/55057",
+    "transformation": "See figures.py and analyze.py",
+    "uncertainty": "None for observed official index values; HAC intervals for coefficients"
+  },
+  {
+    "file": "04_correction_decomposition",
+    "description": "Exact arithmetic identity: 100 delta log(P/E) = 100 delta log P - 100 delta log E. These are log-point contributions, not causal effects. The 2018Q3 peak is selected retrospectively.",
+    "source": "quarterly_inputs.csv; DSEC 65050/65051/65052/55057",
+    "transformation": "See figures.py and analyze.py",
+    "uncertainty": "None for observed official index values; HAC intervals for coefficients"
+  },
+  {
+    "file": "05_coefficients",
+    "description": "Dynamic OLS on 50 quarterly changes. Newey-West HAC 4 lags, finite-sample correction and t critical values. Coefficients are conditional associations, not causal elasticities.",
+    "source": "quarterly_inputs.csv; DSEC 65050/65051/65052/55057",
+    "transformation": "See figures.py and analyze.py",
+    "uncertainty": "None for observed official index values; HAC intervals for coefficients"
+  },
+  {
+    "file": "06_residuals",
+    "description": "Full-period dynamic-regression residuals. ACF bands are approximate 95% white-noise bounds. Ljung-Box lag 4 p=0.755; this is a diagnostic screen, not proof of independence.",
+    "source": "quarterly_inputs.csv; DSEC 65050/65051/65052/55057",
+    "transformation": "See figures.py and analyze.py",
+    "uncertainty": "None for observed official index values; HAC intervals for coefficients"
+  },
+  {
+    "file": "07_model_comparison",
+    "description": "20 expanding-window validation predictions and 8 later test predictions. No-change wins the selection window. The later period has a different ranking; no model was reselected using that period. Latest revised data, not historical vintages.",
+    "source": "quarterly_inputs.csv; DSEC 65050/65051/65052/55057",
+    "transformation": "See figures.py and analyze.py",
+    "uncertainty": "None for observed official index values; HAC intervals for coefficients"
+  },
+  {
+    "file": "08_robustness",
+    "description": "HAC bandwidth and 2017-onward sample sensitivity. The shorter sample has residual autocorrelation (Ljung-Box p=0.012), so its positive interval is not presented as robust confirmation. Multiple exploratory checks, no significance-star selection.",
+    "source": "quarterly_inputs.csv; DSEC 65050/65051/65052/55057",
+    "transformation": "See figures.py and analyze.py",
+    "uncertainty": "None for observed official index values; HAC intervals for coefficients"
+  }
+]

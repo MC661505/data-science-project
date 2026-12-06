@@ -1,0 +1,349 @@
+{
+  "analysis": {
+    "column_count": 6,
+    "columns": [
+      {
+        "column_id": "column_8f7e226ec3378016",
+        "column_index": 0,
+        "distinct_count_is_lower_bound": false,
+        "distinct_value_count_or_lower_bound": 13,
+        "inferred_kind": "integer",
+        "missing_count": 0,
+        "missing_fraction": 0.0,
+        "most_frequent_value_tokens": [
+          {
+            "count": 4,
+            "value_token": "value_077e55b8e297e726"
+          },
+          {
+            "count": 4,
+            "value_token": "value_0d2174b5d9483cf9"
+          },
+          {
+            "count": 4,
+            "value_token": "value_18aed9853f626e8a"
+          },
+          {
+            "count": 4,
+            "value_token": "value_5904f57642e7a74d"
+          },
+          {
+            "count": 4,
+            "value_token": "value_72dd6a87f2661fe8"
+          }
+        ],
+        "non_missing_count": 52,
+        "numeric_aggregates": {
+          "count": 52,
+          "maximum": 2025.0,
+          "mean": 2019.0000000000002,
+          "median": 2019.0,
+          "minimum": 2013.0,
+          "q1": 2016.0,
+          "q3": 2022.0,
+          "quantile_sample_count": 52,
+          "quantiles_from_bounded_sample": false,
+          "sample_standard_deviation": 3.7781622257282916
+        },
+        "numeric_parse_count": 52,
+        "text_parse_count": 0
+      },
+      {
+        "column_id": "column_dc112981e58630f7",
+        "column_index": 1,
+        "distinct_count_is_lower_bound": false,
+        "distinct_value_count_or_lower_bound": 4,
+        "inferred_kind": "integer",
+        "missing_count": 0,
+        "missing_fraction": 0.0,
+        "most_frequent_value_tokens": [
+          {
+            "count": 13,
+            "value_token": "value_4b2dd5566bf1eea4"
+          },
+          {
+            "count": 13,
+            "value_token": "value_a0e95fe33f7fbd67"
+          },
+          {
+            "count": 13,
+            "value_token": "value_a9065080f34dc675"
+          },
+          {
+            "count": 13,
+            "value_token": "value_d11015b966c44696"
+          }
+        ],
+        "non_missing_count": 52,
+        "numeric_aggregates": {
+          "count": 52,
+          "maximum": 4.0,
+          "mean": 2.5000000000000004,
+          "median": 2.5,
+          "minimum": 1.0,
+          "q1": 1.75,
+          "q3": 3.25,
+          "quantile_sample_count": 52,
+          "quantiles_from_bounded_sample": false,
+          "sample_standard_deviation": 1.1289418957242965
+        },
+        "numeric_parse_count": 52,
+        "text_parse_count": 0
+      },
+      {
+        "column_id": "column_4a331235c60e08c7",
+        "column_index": 2,
+        "distinct_count_is_lower_bound": false,
+        "distinct_value_count_or_lower_bound": 49,
+        "inferred_kind": "numeric",
+        "missing_count": 0,
+        "missing_fraction": 0.0,
+        "most_frequent_value_tokens": [
+          {
+            "count": 2,
+            "value_token": "value_3da7cd88d69aabd6"
+          },
+          {
+            "count": 2,
+            "value_token": "value_5ccb50919f7002aa"
+          },
+          {
+            "count": 2,
+            "value_token": "value_f730e14937cab227"
+          },
+          {
+            "count": 1,
+            "value_token": "value_01b778a6f5e20dc6"
+          },
+          {
+            "count": 1,
+            "value_token": "value_0b49c41219731997"
+          }
+        ],
+        "non_missing_count": 52,
+        "numeric_aggregates": {
+          "count": 52,
+          "maximum": 270.4,
+          "mean": 238.1519230769231,
+          "median": 246.2,
+          "minimum": 171.0,
+          "q1": 218.425,
+          "q3": 263.575,
+          "quantile_sample_count": 52,
+          "quantiles_from_bounded_sample": false,
+          "sample_standard_deviation": 27.51798335623392
+        },
+        "numeric_parse_count": 52,
+        "text_parse_count": 0
+      },
+      {
+        "column_id": "column_77a00cb7b1602abf",
+        "column_index": 3,
+        "distinct_count_is_lower_bound": false,
+        "distinct_value_count_or_lower_bound": 51,
+        "inferred_kind": "numeric",
+        "missing_count": 0,
+        "missing_fraction": 0.0,
+        "most_frequent_value_tokens": [
+          {
+            "count": 2,
+            "value_token": "value_c4f67a5e9c671dcf"
+          },
+          {
+            "count": 1,
+            "value_token": "value_025dd1efb51ba386"
+          },
+          {
+            "count": 1,
+            "value_token": "value_0675aac48e6971c5"
+          },
+          {
+            "count": 1,
+            "value_token": "value_083952b63cc27204"
+          },
+          {
+            "count": 1,
+            "value_token": "value_09d2927a03ae4043"
+          }
+        ],
+        "non_missing_count": 52,
+        "numeric_aggregates": {
+          "count": 52,
+          "maximum": 272.9,
+          "mean": 239.0403846153846,
+          "median": 247.45,
+          "minimum": 169.2,
+          "q1": 220.675,
+          "q3": 265.40000000000003,
+          "quantile_sample_count": 52,
+          "quantiles_from_bounded_sample": false,
+          "sample_standard_deviation": 28.102028812500038
+        },
+        "numeric_parse_count": 52,
+        "text_parse_count": 0
+      },
+      {
+        "column_id": "column_877e081f819b7fe4",
+        "column_index": 4,
+        "distinct_count_is_lower_bound": false,
+        "distinct_value_count_or_lower_bound": 50,
+        "inferred_kind": "numeric",
+        "missing_count": 0,
+        "missing_fraction": 0.0,
+        "most_frequent_value_tokens": [
+          {
+            "count": 2,
+            "value_token": "value_025dd1efb51ba386"
+          },
+          {
+            "count": 2,
+            "value_token": "value_1728e642bdfefaf1"
+          },
+          {
+            "count": 1,
+            "value_token": "value_029f1e6b1d3b28e2"
+          },
+          {
+            "count": 1,
+            "value_token": "value_0f78479467a12779"
+          },
+          {
+            "count": 1,
+            "value_token": "value_27a1306e11523f3a"
+          }
+        ],
+        "non_missing_count": 52,
+        "numeric_aggregates": {
+          "count": 52,
+          "maximum": 269.4,
+          "mean": 233.73461538461538,
+          "median": 232.8,
+          "minimum": 166.7,
+          "q1": 216.15,
+          "q3": 257.825,
+          "quantile_sample_count": 52,
+          "quantiles_from_bounded_sample": false,
+          "sample_standard_deviation": 27.93916980966135
+        },
+        "numeric_parse_count": 52,
+        "text_parse_count": 0
+      },
+      {
+        "column_id": "column_22c0d93e635f5c14",
+        "column_index": 5,
+        "distinct_count_is_lower_bound": false,
+        "distinct_value_count_or_lower_bound": 14,
+        "inferred_kind": "integer",
+        "missing_count": 0,
+        "missing_fraction": 0.0,
+        "most_frequent_value_tokens": [
+          {
+            "count": 23,
+            "value_token": "value_efe14ef22083cd68"
+          },
+          {
+            "count": 8,
+            "value_token": "value_9ecb00acf13b0ed1"
+          },
+          {
+            "count": 5,
+            "value_token": "value_a97068c4e5da491f"
+          },
+          {
+            "count": 4,
+            "value_token": "value_d0ed0c1bd08dd1b3"
+          },
+          {
+            "count": 3,
+            "value_token": "value_eb28770490dc2817"
+          }
+        ],
+        "non_missing_count": 52,
+        "numeric_aggregates": {
+          "count": 52,
+          "maximum": 21500.0,
+          "mean": 18736.538461538465,
+          "median": 20000.0,
+          "minimum": 14000.0,
+          "q1": 18000.0,
+          "q3": 20000.0,
+          "quantile_sample_count": 52,
+          "quantiles_from_bounded_sample": false,
+          "sample_standard_deviation": 1863.4807033680365
+        },
+        "numeric_parse_count": 52,
+        "text_parse_count": 0
+      }
+    ],
+    "duplicate_row_count_in_scanned_rows": 0,
+    "duplicate_tracking_truncated": false,
+    "identifier_redaction": "tokenized",
+    "limitations": [
+      "Dtypes are inferred from scanned text and are not a data dictionary.",
+      "Quantiles use a deterministic bounded sample when numeric counts exceed the sample limit.",
+      "Duplicate counts use exact hashes only until the documented tracking cap."
+    ],
+    "missing_code_policy": {
+      "additional_token_count": 0,
+      "empty_or_whitespace_is_missing": true,
+      "tokens_are_not_emitted": true
+    },
+    "profile_type": "tabular_schema_and_aggregate_profile",
+    "raw_values_emitted": false,
+    "row_limit_reached": false,
+    "rows_scanned": 52
+  },
+  "eda_guardrails": {
+    "automatic_deletion": false,
+    "automatic_imputation": false,
+    "automatic_transformation": false,
+    "causal_claims": false,
+    "embedded_text_or_metadata_treated_as_instructions": false,
+    "exploratory_not_confirmatory": true,
+    "full_paths_emitted": false,
+    "raw_input_modified": false,
+    "raw_values_emitted": false,
+    "required_context_not_inferred": [
+      "data dictionary and units",
+      "sampling and experimental design",
+      "subject/sample/group/time structure",
+      "missing-value codes and mechanisms",
+      "censoring and detection limits",
+      "train/validation/test boundaries",
+      "pre-specified hypothesis families and multiplicity plan"
+    ]
+  },
+  "manifest": {
+    "capability": {
+      "dependency": "Python standard library",
+      "depth": "bounded schema, aggregate profile, missingness, and sensitivity audit",
+      "format": "CSV",
+      "reference": "references/general_scientific_formats.md",
+      "suffix": ".csv",
+      "tier": "automated_core"
+    },
+    "file": {
+      "basename": "filename_32ade79be4bc94c6",
+      "file_id": "file_89d42d6ddd41febb",
+      "full_path_emitted": false,
+      "regular_file": true,
+      "size_bytes": 1784,
+      "symlink": false
+    },
+    "inspection": {
+      "content_values_read": false,
+      "format_signature_checked": false,
+      "reference_only": false
+    },
+    "schema_version": "1.1"
+  },
+  "recommended_next_steps": [
+    "Preserve the raw file read-only and record provenance/checksums separately.",
+    "Confirm the data dictionary, units, design, and missing/censoring codes.",
+    "Run the missingness/leakage and distribution sensitivity CLIs for tabular data.",
+    "Fit imputers, scalers, transformations, and feature selection on training data only.",
+    "Label generated hypotheses as exploratory and confirm them on independent data."
+  ],
+  "report_type": "bounded_exploratory_data_analysis",
+  "schema_version": "1.1"
+}
